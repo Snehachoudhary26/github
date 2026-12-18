@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays">3500. Minimum Cost to Divide Array Into Subarrays</a></h2><h3>Hard</h3><hr><p>You are given two integer arrays, <code>nums</code> and <code>cost</code>, of the same size, and an integer <code>k</code>.</p>
+<h2><a href="https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays">3765. Minimum Cost to Divide Array Into Subarrays</a></h2><h3>Hard</h3><hr><p>You are given two integer arrays, <code>nums</code> and <code>cost</code>, of the same size, and an integer <code>k</code>.</p>
 
 <p>You can divide <code>nums</code> into <span data-keyword="subarray-nonempty">subarrays</span>. The cost of the <code>i<sup>th</sup></code> subarray consisting of elements <code>nums[l..r]</code> is:</p>
 
