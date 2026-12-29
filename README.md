@@ -39,6 +39,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/Snehachoudhary26/github/tree/master/3483-unique-3-digit-even-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Snehachoudhary26/github/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/Snehachoudhary26/github/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Snehachoudhary26/github/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Snehachoudhary26/github/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Snehachoudhary26/github/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -176,6 +177,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Snehachoudhary26/github/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Snehachoudhary26/github/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/Snehachoudhary26/github/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/Snehachoudhary26/github/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Snehachoudhary26/github/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Snehachoudhary26/github/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -310,6 +312,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Snehachoudhary26/github/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Snehachoudhary26/github/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Snehachoudhary26/github/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Snehachoudhary26/github/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -337,6 +340,7 @@
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Snehachoudhary26/github/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Snehachoudhary26/github/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Snehachoudhary26/github/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -390,6 +394,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Snehachoudhary26/github/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -414,4 +419,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Snehachoudhary26/github/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Snehachoudhary26/github/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
